@@ -12,6 +12,6 @@
   "license": "ISC",
   "dependencies": {
     "colors": "^1.2.1",
-    "glob": "^7.1.2"
+    "glob": "^13.0.6"
   }
 }
